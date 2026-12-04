@@ -173,6 +173,9 @@ export const images = {
   bannerTerminal: { src: '/img/banner-terminal-contentores.webp', w: 1920, h: 1008, alt: 'Terminal portuário com contentores empilhados, grua e dois profissionais de colete refletor' },
   bannerIndustria: { src: '/img/banner-industria.webp', w: 1920, h: 1078, alt: 'Instalação industrial com colunas e tubagens e equipas de colete refletor no local' },
   bannerCamioes: { src: '/img/banner-camioes-contentor.webp', w: 1920, h: 997, alt: 'Coluna de camiões com contentores e camião basculante em estrada de terra' },
+  cardTerminal: { src: '/img/card-terminal-contentores.webp', w: 960, h: 521, alt: 'Terminal portuário com grua e contentores empilhados' },
+  cardTerminalCamioes: { src: '/img/card-terminal-camioes.webp', w: 960, h: 521, alt: 'Camiões sobre plataformas no terminal de contentores, prontos para distribuição' },
+  cardCamioesRota: { src: '/img/card-camioes-rota.webp', w: 960, h: 498, alt: 'Coluna de camiões com contentores em estrada' },
   bannerMaquinas: { src: '/img/banner-maquinas-operadora.webp', w: 1920, h: 840, alt: 'Profissional de capacete amarelo ao telefone junto a um empilhador em armazém' },
 };
 
@@ -263,9 +266,9 @@ export const services = [
     intro:
       'Transportamos mercadorias em todo o território nacional, com foco em segurança e acompanhamento rigoroso.',
     items: [
-      { icon: 'box', title: 'Cargas Gerais e Contentorizadas', text: 'Capacidade para mover diversos tipos de mercadorias com segurança.', image: images.operacaoContentor },
-      { icon: 'warehouse', title: 'Distribuição Estratégica', text: 'Logística directa para empresas, armazéns e obras em todo o país.', image: images.transporteCamiao },
-      { icon: 'route', title: 'Gestão de Rotas', text: 'Planeamento optimizado e acompanhamento em tempo real da carga.', image: images.responsavelCamiao },
+      { icon: 'box', title: 'Cargas Gerais e Contentorizadas', text: 'Capacidade para mover diversos tipos de mercadorias com segurança.', image: images.cardTerminal },
+      { icon: 'warehouse', title: 'Distribuição Estratégica', text: 'Logística directa para empresas, armazéns e obras em todo o país.', image: images.cardTerminalCamioes },
+      { icon: 'route', title: 'Gestão de Rotas', text: 'Planeamento optimizado e acompanhamento em tempo real da carga.', image: images.cardCamioesRota },
     ],
     highlight: { label: 'Cobertura', text: 'Em todo o território nacional' },
     image: images.camiaoEquipa,
