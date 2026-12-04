@@ -74,7 +74,7 @@ export default function Sobre() {
       <section className="grey-band band-pad" aria-labelledby="qualidade-title">
         <div className="container split split-media-left">
           <Reveal className="split-media">
-            <Img image={images.responsavelCamiao} position="center 30%" />
+            <Img image={images.bannerBriefing} position="38% center" />
           </Reveal>
           <div className="split-copy">
             <MainTitle id="qualidade-title" title={quality.title} />
