@@ -9,7 +9,7 @@
   left: 0;
   right: 0;
   z-index: 100;
-  background: var(--brand);
+  background: #03336f; /* azul escuro do menu (igual ao rodapé) */
   color: #fff;
   transition: box-shadow 0.2s;
 }
@@ -305,7 +305,7 @@
 
 @media (max-width: 760px) {
   .site-header {
-    background: var(--sky-header);
+    background: #03336f;
   }
 }
 
