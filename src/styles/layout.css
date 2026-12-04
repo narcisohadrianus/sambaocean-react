@@ -311,7 +311,7 @@
 
 /* ---------- Rodapé (4 colunas, ao estilo do site HONESUS, sobre o azul da marca) ---------- */
 .site-footer {
-  --footer-bg: var(--brand); /* o mesmo azul da marca do cabeçalho (#2D66AE) */
+  --footer-bg: #03336f; /* azul escuro (o mesmo da faixa "Proposta formal em 24h") */
   --footer-text: rgba(255, 255, 255, 0.92); /* quase branco: contraste ≈ 5:1 sobre o azul */
   --footer-icon: #e3edf9; /* azul muito claro para os ícones de contacto */
   background: var(--footer-bg);
