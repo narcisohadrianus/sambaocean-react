@@ -160,7 +160,7 @@ export default function Contactos() {
 
   return (
     <>
-      <PageBanner title="Contactos" image={images.hero} position="center 55%" crumbs={[{ label: 'Contactos' }]} />
+      <PageBanner title="Contactos" image={images.bannerBriefing} position="center 30%" crumbs={[{ label: 'Contactos' }]} />
 
       <section className="section" aria-labelledby="fale-title">
         <div className="container">
