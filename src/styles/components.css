@@ -900,9 +900,10 @@
 
 /* ---------- Chamada final (faixa azul sólida) ---------- */
 .cta-solid {
-  background: #fff;
+  background: #03336f;
   color: #fff;
-  padding: 72px 0;
+  padding: 56px 0;
+  margin-bottom: 64px; /* faixa branca a separar do rodapé */
 }
 
 .cta-solid-inner {
@@ -1004,20 +1005,10 @@ button[disabled] {
   cursor: wait;
 }
 
-/* A faixa da proposta passa a ser um bloco azul destacado sobre fundo branco,
-   bem separado do rodapé (que tem o mesmo azul). */
-.cta-solid-inner {
-  background: #03336f;
-  padding: 48px 56px;
-  box-shadow: 0 18px 40px -20px rgba(3, 51, 111, 0.55);
-}
-
+/* Faixa da proposta de ponta a ponta; o espaço branco por baixo separa-a do rodapé. */
 @media (max-width: 860px) {
   .cta-solid {
-    padding: 48px 0;
-  }
-
-  .cta-solid-inner {
-    padding: 36px 24px;
+    padding: 44px 0;
+    margin-bottom: 40px;
   }
 }
