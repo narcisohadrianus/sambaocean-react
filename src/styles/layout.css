@@ -316,6 +316,7 @@
   --footer-icon: #e3edf9; /* azul muito claro para os ícones de contacto */
   background: var(--footer-bg);
   color: var(--footer-text);
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 .site-footer :focus-visible {
@@ -335,8 +336,8 @@
 .footer-grid {
   display: grid;
   grid-template-columns: 1.5fr 1fr 1fr 1.35fr;
-  gap: 48px;
-  padding: 64px 0 48px;
+  gap: 40px;
+  padding: 44px 0 32px;
 }
 
 .footer-logo {
