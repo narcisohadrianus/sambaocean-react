@@ -170,7 +170,7 @@ export const images = {
   bannerCais: { src: '/img/banner-estiva-cais.webp', w: 1920, h: 1080, alt: 'Equipa de operações da SAMBA OCEAN a movimentar sacaria no cais, com camião e navio ao fundo' },
   bannerPorao: { src: '/img/banner-estiva-porao.webp', w: 1920, h: 1084, alt: 'Vista de cima da equipa de estiva da SAMBA OCEAN a manusear sacos no porão de um navio' },
   bannerMaquinasPesadas: { src: '/img/banner-maquinas-pesadas.webp', w: 1920, h: 1080, alt: 'Máquinas pesadas — pá carregadora de rastos, cilindro compactador e escavadoras — num terreno em preparação' },
-  bannerTerminal: { src: '/img/banner-terminal-contentores.webp', w: 1920, h: 1008, alt: 'Terminal portuário com contentores empilhados, grua e dois profissionais de colete refletor' },
+  bannerTerminal: { src: '/img/banner-terminal-contentores.webp', w: 1920, h: 1008, alt: 'Terminal portuário com contentores empilhados, grua e camiões sobre plataformas' },
   bannerIndustria: { src: '/img/banner-industria.webp', w: 1920, h: 1078, alt: 'Instalação industrial com colunas e tubagens e equipas de colete refletor no local' },
   bannerCamioes: { src: '/img/banner-camioes-contentor.webp', w: 1920, h: 997, alt: 'Coluna de camiões com contentores e camião basculante em estrada de terra' },
   cardTerminal: { src: '/img/card-terminal-contentores.webp', w: 960, h: 521, alt: 'Terminal portuário com grua e contentores empilhados' },
