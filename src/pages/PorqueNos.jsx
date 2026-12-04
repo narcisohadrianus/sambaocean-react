@@ -10,7 +10,7 @@ export default function PorqueNos() {
 
   return (
     <>
-      <PageBanner title="Porquê nós" image={images.bannerCamioes} position="center 55%" crumbs={[{ label: 'Porquê nós' }]} />
+      <PageBanner title="Porquê nós" image={images.bannerCamioes} position="center 72%" crumbs={[{ label: 'Porquê nós' }]} />
 
       <section className="section" aria-labelledby="porque-title">
         <div className="container">

@@ -172,7 +172,7 @@ export const images = {
   bannerMaquinasPesadas: { src: '/img/banner-maquinas-pesadas.webp', w: 1920, h: 1080, alt: 'Máquinas pesadas — pá carregadora de rastos, cilindro compactador e escavadoras — num terreno em preparação' },
   bannerTerminal: { src: '/img/banner-terminal-contentores.webp', w: 1920, h: 1008, alt: 'Terminal portuário com contentores empilhados, grua e camiões sobre plataformas' },
   bannerIndustria: { src: '/img/banner-industria.webp', w: 1920, h: 1192, alt: 'Complexo industrial com colunas, tubagens e estruturas verdes' },
-  bannerCamioes: { src: '/img/banner-camioes-contentor.webp', w: 1920, h: 997, alt: 'Coluna de camiões com contentores e camião basculante em estrada de terra' },
+  bannerCamioes: { src: '/img/banner-camioes-contentor.webp', w: 1870, h: 1078, alt: 'Camiões com contentores em fila, com um profissional de colete a fazer o controlo da carga' },
   cardTerminal: { src: '/img/card-terminal-contentores.webp', w: 960, h: 521, alt: 'Terminal portuário com grua e contentores empilhados' },
   cardTerminalCamioes: { src: '/img/card-armazem-distribuicao.webp', w: 780, h: 470, alt: 'Armazém de distribuição com estantes e paletes de mercadoria organizadas' },
   cardCamioesRota: { src: '/img/card-camioes-rota.webp', w: 960, h: 498, alt: 'Coluna de camiões com contentores em estrada' },
