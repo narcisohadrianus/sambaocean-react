@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import usePageMeta from '../hooks/usePageMeta';
-import { meta, company, contacts, capacity, process as processInfo, why, values, images } from '../data/site';
+import { meta, company, contacts, coverage, process as processInfo, why, values, images } from '../data/site';
 import Icon, { BtnArrow } from '../components/Icon';
 import Reveal from '../components/Reveal';
 import HeroCarousel from '../components/HeroCarousel';
@@ -57,9 +57,9 @@ export default function Home() {
           <div className="where-copy">
             <MainTitle id="onde-title" title="Onde estamos" />
             <Reveal>
-              <p className="big-sub">Cobertura nacional</p>
-              <p className="big-label">De Luanda para todas as províncias e vice‑versa</p>
-              <p>{capacity.paragraphs[0]}</p>
+              <p className="big-sub">{coverage.title}</p>
+              <p className="big-label">{coverage.label}</p>
+              <p>{coverage.text}</p>
               <div className="address-block">
                 <Icon name="pin" size={22} strokeWidth={1.5} />
                 <div>
@@ -72,7 +72,7 @@ export default function Home() {
                 </div>
               </div>
               <Link to="/sectores" className="main-btn">
-                Rede e sectores
+                Sectores de actuação
                 <BtnArrow />
               </Link>
             </Reveal>

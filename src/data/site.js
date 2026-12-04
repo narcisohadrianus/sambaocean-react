@@ -12,12 +12,12 @@ export const company = {
   name: 'SAMBA OCEAN',
   legalName: 'SAMBA OCEAN – PRESTAÇÃO DE SERVIÇOS, Lda.',
   footerName: 'SAMBA OCEAN · PRESTAÇÃO DE SERVIÇOS, LDA',
-  tagline: 'Movemos Angola. Com força, segurança e pontualidade.',
-  closingTagline: 'A força que move o teu negócio.',
+  tagline: 'Excelência em carga e operações com segurança',
+  closingTagline: 'A força que move o teu negócio',
   location: 'Talatona · Luanda · Angola',
-  pills: ['Logística', 'Transporte', 'Estiva', 'Equipamentos'],
+  pills: ['Transporte de Mercadoria', 'Estiva', 'Aluguer de Máquinas Pesadas e Defensas'],
   shortDescription:
-    'Soluções logísticas e operacionais para empresas que precisam de mover mercadoria e operar com eficiência em todo o país.',
+    'Soluções integradas, pautadas pela qualidade, eficiência e segurança, para mover a sua operação.',
   year: 2026,
   siteUrl: 'https://www.sambaocean.com',
 };
@@ -36,12 +36,6 @@ export const contacts = {
   mapQuery: 'Talatona, Luanda, Angola',
 };
 
-export const officialData = [
-  { label: 'NIF', value: '5003456773' },
-  { label: 'Matrícula', value: '40138-26/260818' },
-  { label: 'Sede', value: 'Talatona, Luanda, Angola' },
-];
-
 /* ---------- Navegação ---------- */
 /* Menu principal (6 entradas; o logótipo também leva à página inicial).
    "children" = submenu que abre ao passar o rato / com o teclado. */
@@ -52,9 +46,9 @@ export const nav = [
     to: '/servicos',
     label: 'Serviços',
     children: [
-      { to: '/servicos#transporte', label: 'Transporte Interprovincial' },
-      { to: '/servicos#estiva', label: 'Equipas de Estiva' },
-      { to: '/servicos#maquinas', label: 'Aluguer de Máquinas' },
+      { to: '/servicos#transporte', label: 'Transporte de Mercadoria' },
+      { to: '/servicos#estiva', label: 'Estiva' },
+      { to: '/servicos#maquinas', label: 'Aluguer de Máquinas Pesadas e Defensas' },
       { to: '/servicos#como-actuamos', label: 'Como actuamos' },
     ],
   },
@@ -69,7 +63,7 @@ export const footerNav = nav.map(({ to, label }) => ({ to, label }));
 /* ---------- Rodapé (4 colunas: marca · empresa · serviços · contactos) ---------- */
 export const footer = {
   description:
-    'Soluções logísticas e operacionais para empresas que precisam de mover mercadoria e operar com eficiência em todo o país.',
+    'Soluções integradas, pautadas pela qualidade, eficiência e segurança, para mover a sua operação.',
   /* Botões redondos por baixo da descrição (a SAMBA OCEAN não tem redes sociais) */
   quickLinks: [
     { icon: 'whatsapp', href: 'https://wa.me/244924188376', label: 'WhatsApp (abre numa nova janela)', external: true },
@@ -90,9 +84,9 @@ export const footer = {
     {
       title: 'Serviços',
       links: [
-        { to: '/servicos#transporte', label: 'Transporte Interprovincial' },
-        { to: '/servicos#estiva', label: 'Equipas de Estiva' },
-        { to: '/servicos#maquinas', label: 'Aluguer de Máquinas' },
+        { to: '/servicos#transporte', label: 'Transporte de Mercadoria' },
+        { to: '/servicos#estiva', label: 'Estiva' },
+        { to: '/servicos#maquinas', label: 'Aluguer de Máquinas Pesadas e Defensas' },
         { to: '/servicos#como-actuamos', label: 'Como actuamos' },
       ],
     },
@@ -100,33 +94,31 @@ export const footer = {
   contactsTitle: 'Contactos',
   addressLines: ['Condomínio Boulevard Benfica, Torre B1, Casa nº 502', 'Talatona — Luanda, Angola'],
   copyright: '© 2026 SAMBA OCEAN – Prestação de Serviços, Lda. Todos os direitos reservados',
-  legal: [
-    { label: 'NIF', value: '5003456773' },
-    { label: 'Matrícula', value: '40138-26/260818' },
-  ],
+  /* Dados legais na barra do rodapé (a apresentação actual não os indica) */
+  legal: [],
 };
 
 /* ---------- Metadados (título + descrição por página) ---------- */
 export const meta = {
   home: {
-    title: 'SAMBA OCEAN · Logística, Transporte, Estiva e Equipamentos em Angola',
+    title: 'SAMBA OCEAN · Transporte de Mercadoria, Estiva e Aluguer de Máquinas Pesadas e Defensas',
     description:
-      'Movemos Angola. Com força, segurança e pontualidade. Transporte interprovincial, equipas de estiva e aluguer de máquinas com operador especializado, a partir de Talatona, Luanda.',
+      'Excelência em carga e operações com segurança. Transporte de mercadoria, estiva e aluguer de máquinas pesadas e defensas, a partir de Talatona, Luanda.',
   },
   sobre: {
     title: 'Quem Somos · SAMBA OCEAN',
     description:
-      'Conheça a SAMBA OCEAN: sociedade comercial de direito angolano, sediada em Talatona, Luanda. Missão, visão, valores e dados oficiais.',
+      'Conheça a SAMBA OCEAN: sociedade comercial de direito angolano, sediada em Talatona, Luanda. Missão, visão e valores.',
   },
   servicos: {
-    title: 'Serviços · Transporte, Estiva e Aluguer de Máquinas · SAMBA OCEAN',
+    title: 'Serviços · Transporte de Mercadoria, Estiva e Aluguer de Máquinas Pesadas e Defensas · SAMBA OCEAN',
     description:
-      'Transporte interprovincial de Luanda para todas as províncias, equipas de estiva treinadas e aluguer de máquinas com operador especializado.',
+      'Transporte de mercadoria em todo o território nacional, estiva com equipas treinadas e aluguer de máquinas pesadas e defensas com operador especializado.',
   },
   sectores: {
-    title: 'Sectores e Capacidade de Resposta · SAMBA OCEAN',
+    title: 'Sectores de Actuação · SAMBA OCEAN',
     description:
-      'Portos e terminais, indústria e construção civil. Uma rede de motoristas, equipas de estiva e parceiros operacionais distribuídos por Angola.',
+      'Logístico, portos e terminais e indústria: soluções desenhadas para responder às exigências críticas de sectores fundamentais da economia nacional.',
   },
   porque: {
     title: 'Porquê a Samba Ocean? · SAMBA OCEAN',
@@ -180,28 +172,28 @@ export const images = {
 /* ---------- Carrossel da página inicial (4 destaques) ---------- */
 export const heroSlides = [
   {
-    title: 'Movemos Angola',
-    text: 'Com força, segurança e pontualidade.',
+    title: 'Excelência em carga e operações com segurança',
+    text: 'Soluções integradas, pautadas pela qualidade, eficiência e segurança, para mover a sua operação.',
     cta: { label: 'Pedir proposta', to: '/contactos#proposta' },
     image: images.bannerBriefing,
     position: '30% 40%',
   },
   {
-    title: 'Transporte Interprovincial',
-    text: 'De Luanda para todas as províncias e vice-versa.',
+    title: 'Transporte de Mercadoria',
+    text: 'Em todo o território nacional, com segurança e acompanhamento rigoroso.',
     cta: { label: 'Saiba mais', to: '/servicos#transporte' },
     image: images.bannerCais,
     position: '65% 45%',
   },
   {
-    title: 'Equipas de Estiva',
-    text: 'Equipas treinadas para carga e descarga com máxima segurança e rapidez.',
+    title: 'Estiva',
+    text: 'Equipas treinadas para carga e descarga de mercadoria com máxima segurança e rapidez.',
     cta: { label: 'Saiba mais', to: '/servicos#estiva' },
     image: images.bannerPorao,
     position: '60% 50%',
   },
   {
-    title: 'Aluguer de Máquinas',
+    title: 'Aluguer de Máquinas Pesadas e Defensas',
     text: 'Apoie a sua operação sem necessidade de investimento em activos fixos.',
     cta: { label: 'Saiba mais', to: '/servicos#maquinas' },
     image: images.bannerMaquinas,
@@ -214,30 +206,34 @@ export const about = {
   eyebrow: '01 — Quem Somos',
   title: 'Quem Somos',
   text:
-    'A SAMBA OCEAN é uma sociedade comercial de direito angolano, sediada em Talatona, Luanda, especializada em soluções logísticas e operacionais para empresas que precisam de mover mercadoria e operar com eficiência em todo o país.',
-  quote:
-    'Não somos apenas transportadores. Somos parceiros operacionais que actuam na resolução de desafios logísticos críticos.',
+    'A SAMBA OCEAN é uma sociedade comercial de direito angolano, sediada em Talatona, Luanda, especializada em movimentação e distribuição de mercadorias e soluções operacionais ligadas ao sector logístico, industrial, portos e terminais.',
+  quote: 'Somos parceiros operacionais que actuam na resolução de desafios logísticos e operacionais.',
   quoteHighlights: ['parceiros operacionais'],
 };
 
 export const mission = {
-  eyebrow: '02 — Norteadores Estratégicos',
+  eyebrow: 'Missão, Visão e Valores',
   title: 'Missão e Visão',
+  subtitle: 'Qualidade, eficiência e segurança ao serviço de cada cliente',
   mission:
-    'A missão da SAMBA OCEAN – PRESTAÇÃO DE SERVIÇOS, Lda. é oferecer soluções integradas de logística, transporte rodoviário de mercadorias, estiva e aluguer de equipamentos, pautadas pela qualidade, eficiência, segurança e inovação, garantindo respostas rápidas e personalizadas às necessidades dos clientes e contribuindo para a optimização dos seus resultados.',
+    'A missão da SAMBA OCEAN – PRESTAÇÃO DE SERVIÇOS, Lda. é oferecer soluções integradas pautadas pela qualidade, eficiência e segurança, garantindo respostas rápidas e personalizadas às necessidades dos clientes e contribuindo para a optimização dos seus resultados.',
   vision:
-    'Ser uma empresa de referência e excelência, a nível nacional e continental, nos sectores da logística, transporte rodoviário de mercadorias, estiva e aluguer de equipamentos, reconhecida pela qualidade dos serviços, eficiência operacional, inovação e capacidade de oferecer soluções competitivas e sustentáveis.',
+    'Ser uma empresa de referência e excelência, a nível nacional e continental, nas áreas de actuação: Transporte de Mercadoria, Estiva e Aluguer de Máquinas Pesadas e Defensas.',
+  summary:
+    'Soluções integradas de transporte, estiva e aluguer de equipamentos, com respostas rápidas e personalizadas às necessidades de cada cliente.',
 };
 
 export const values = {
-  eyebrow: '02 — Missão, Visão e Valores',
+  eyebrow: 'Missão, Visão e Valores',
   title: 'Os Nossos Valores',
-  intro: 'A SAMBA OCEAN orienta a sua actuação com base nos seguintes valores fundamentais.',
+  /* Frase da apresentação: valores enunciados num só parágrafo */
+  intro:
+    'Excelência na qualidade e melhoria contínua, Integridade com ética, transparência e honestidade, Responsabilidade no rigoroso cumprimento das obrigações e Compromisso com o Cliente em soluções personalizadas e respostas eficazes.',
   items: [
-    { icon: 'star', title: 'Excelência', text: 'Qualidade e melhoria contínua.' },
-    { icon: 'scale', title: 'Integridade', text: 'Ética, transparência e honestidade.' },
-    { icon: 'checkCircle', title: 'Responsabilidade', text: 'Rigoroso cumprimento das obrigações.' },
-    { icon: 'handshake', title: 'Compromisso com o Cliente', text: 'Soluções personalizadas e respostas eficazes.' },
+    { icon: 'star', title: 'Excelência', text: 'Na qualidade e melhoria contínua.' },
+    { icon: 'scale', title: 'Integridade', text: 'Com ética, transparência e honestidade.' },
+    { icon: 'checkCircle', title: 'Responsabilidade', text: 'No rigoroso cumprimento das obrigações.' },
+    { icon: 'handshake', title: 'Compromisso com o Cliente', text: 'Em soluções personalizadas e respostas eficazes.' },
   ],
 };
 
@@ -245,8 +241,7 @@ export const values = {
 export const servicesIntro = {
   eyebrow: '03 — Áreas de Actuação',
   title: 'Áreas de Actuação',
-  text:
-    'O portfólio da SAMBA OCEAN combina transporte, mobilização e suporte técnico, permitindo-nos actuar em diferentes fases da cadeia logística angolana.',
+  text: 'Soluções integradas para mover a sua operação em todo o território nacional.',
 };
 
 export const services = [
@@ -255,17 +250,17 @@ export const services = [
     filterLabel: 'Transporte',
     number: '01',
     icon: 'truck',
-    eyebrow: '03 — Transporte Rodoviário',
-    title: 'Transporte Interprovincial',
-    short: 'De Luanda para todas as províncias e vice-versa.',
+    eyebrow: '03 — Áreas de Actuação',
+    title: 'Transporte de Mercadoria',
+    short: 'Em todo o território nacional, com segurança e acompanhamento rigoroso.',
     intro:
-      'Transportamos mercadorias de Luanda para todas as províncias e vice-versa, com foco em segurança e acompanhamento rigoroso.',
+      'Transportamos mercadorias em todo o território nacional, com foco em segurança e acompanhamento rigoroso.',
     items: [
       { icon: 'box', title: 'Cargas Gerais e Contentorizadas', text: 'Capacidade para mover diversos tipos de mercadorias com segurança.', image: images.operacaoContentor },
       { icon: 'warehouse', title: 'Distribuição Estratégica', text: 'Logística directa para empresas, armazéns e obras em todo o país.', image: images.transporteCamiao },
       { icon: 'route', title: 'Gestão de Rotas', text: 'Planeamento optimizado e acompanhamento em tempo real da carga.', image: images.responsavelCamiao },
     ],
-    highlight: { label: 'Cobertura', text: 'De Luanda para todas as províncias' },
+    highlight: { label: 'Cobertura', text: 'Em todo o território nacional' },
     image: images.camiaoEquipa,
     cardImage: images.transporteCamiao,
   },
@@ -274,14 +269,14 @@ export const services = [
     filterLabel: 'Estiva',
     number: '02',
     icon: 'team',
-    eyebrow: '03 — Estiva',
-    title: 'Equipas de Estiva',
-    short: 'Carga e descarga com máxima segurança e rapidez.',
+    eyebrow: '03 — Áreas de Actuação',
+    title: 'Estiva',
+    short: 'Carga e descarga de mercadoria com máxima segurança e rapidez.',
     intro: 'Disponibilizamos equipas treinadas para operações de carga e descarga com máxima segurança e rapidez.',
     items: [
-      { icon: 'container', title: 'Carga e descarga de camiões e contentores', image: images.estivaDescarga },
+      { icon: 'container', title: 'Carga e descarga de mercadoria', image: images.estivaDescarga },
       { icon: 'package', title: 'Manuseamento de mercadoria pesada e delicada', image: images.estivaCarga },
-      { icon: 'warehouse', title: 'Organização logística em armazéns e obras', image: images.armazemCarga },
+      { icon: 'warehouse', title: 'Organização logística de mercadoria', image: images.armazemCarga },
     ],
     highlight: { label: 'Equipas treinadas', text: 'Carga e descarga com máxima segurança e rapidez' },
     image: images.estivaPorto,
@@ -292,16 +287,16 @@ export const services = [
     filterLabel: 'Máquinas',
     number: '03',
     icon: 'loader',
-    eyebrow: '03 — Equipamentos',
-    title: 'Aluguer de Máquinas',
-    short: 'Equipamento com operador especializado.',
+    eyebrow: '03 — Áreas de Actuação',
+    title: 'Aluguer de Máquinas Pesadas e Defensas',
+    short: 'Equipamento com operador especializado, sem investimento em activos fixos.',
     intro: 'Apoie a sua operação sem necessidade de investimento em activos fixos.',
     items: [
-      { icon: 'forklift', title: 'Movimentação de carga em armazéns e portos', image: images.sectorPortos },
-      { icon: 'helmet', title: 'Apoio logístico em obras', image: images.sectorConstrucao },
-      { icon: 'operator', title: 'Equipamento com operador especializado', image: images.maquinasCarregadora },
+      { icon: 'forklift', title: 'Movimentação de grandes volumes', image: images.sectorPortos },
+      { icon: 'loader', title: 'Preparação de terrenos', image: images.maquinasCarregadora },
+      { icon: 'shield', title: 'Absorção de impacto', image: images.estivaCais },
     ],
-    highlight: { label: 'Equipamentos', text: 'Equipamento entregue com operador especializado' },
+    highlight: { label: 'Equipamentos', text: 'Equipamento com operador especializado' },
     image: images.maquinasOperadora,
     cardImage: images.maquinasCarregadora,
   },
@@ -311,20 +306,21 @@ export const services = [
 export const process = {
   eyebrow: '04 — Como Actuamos nas Operações',
   title: 'Como Actuamos',
-  intro: 'Actuamos como um único ponto de contacto, integrando serviços para simplificar a sua coordenação logística.',
+  /* Texto de ligação construído a partir da apresentação (ponto único de contacto) */
+  intro: 'Ponto único de contacto: serviços integrados para simplificar a sua coordenação logística.',
   steps: [
     { number: '01', icon: 'search', title: 'Diagnóstico da necessidade do cliente' },
     { number: '02', icon: 'fileClock', title: 'Proposta comercial formal em 24h', featured: true },
     { number: '03', icon: 'team', title: 'Mobilização logística e de equipas' },
     { number: '04', icon: 'eye', title: 'Execução da operação com acompanhamento' },
-    { number: '05', icon: 'flag', title: 'Conclusão e confirmação de entrega' },
+    { number: '05', icon: 'flag', title: 'Conclusão da operação' },
   ],
 };
 
 export const insurance = {
   title: 'Protecção e responsabilidade operacional',
   text:
-    'As nossas operações contam com cobertura de seguros aplicável. Assumimos a responsabilidade pelos danos comprovadamente causados à mercadoria e a terceiros, nos termos da legislação em vigor e das condições das respectivas apólices.',
+    'As nossas operações contam com cobertura de seguros. Assumimos a responsabilidade pelos danos e prejuízos causados que nos sejam imputáveis.',
 };
 
 /* ---------- Sectores ---------- */
@@ -336,52 +332,42 @@ export const sectors = {
   items: [
     {
       number: '01',
-      icon: 'anchor',
-      title: 'Portos e Terminais',
-      text: 'Movimentação e descarga de contentores.',
-      related: ['Equipas de Estiva', 'Aluguer de Máquinas'],
-      image: images.estivaCais,
+      icon: 'truck',
+      title: 'Logístico',
+      text: 'Movimentação e distribuição de mercadorias.',
+      related: ['Transporte de Mercadoria', 'Estiva'],
+      image: images.armazemCarga,
     },
     {
       number: '02',
-      icon: 'factory',
-      title: 'Indústria',
-      text: 'Abastecimento e distribuição de mercadoria.',
-      related: ['Transporte Interprovincial', 'Equipas de Estiva'],
-      image: images.sectorIndustria,
+      icon: 'anchor',
+      title: 'Portos e Terminais',
+      text: 'Movimentação e descarga de contentores.',
+      related: ['Estiva', 'Aluguer de Máquinas Pesadas e Defensas'],
+      image: images.estivaCais,
     },
     {
       number: '03',
-      icon: 'helmet',
-      title: 'Construção Civil',
-      text: 'Apoio logístico e equipamentos em obra.',
-      related: ['Aluguer de Máquinas', 'Transporte Interprovincial'],
-      image: images.sectorConstrucao,
+      icon: 'factory',
+      title: 'Indústria',
+      text: 'Abastecimento e distribuição de mercadoria.',
+      related: ['Transporte de Mercadoria', 'Estiva'],
+      image: images.sectorIndustria,
     },
   ],
 };
 
-/* ---------- Capacidade de resposta e rede ---------- */
-export const capacity = {
-  eyebrow: '06 — Capacidade de Resposta e Rede',
-  title: 'Capacidade de Resposta e Rede',
-  paragraphs: [
-    'A nossa capacidade operacional é apoiada por uma rede de motoristas, equipas de estiva e parceiros operacionais distribuídos por Angola.',
-    'Esta estrutura permite-nos mobilizar meios em diferentes regiões e assegurar o cumprimento de prazos em operações complexas ou urgentes.',
-  ],
-  items: [
-    { icon: 'steering', title: 'Motoristas', text: 'Rede de motoristas para o transporte de Luanda para todas as províncias e vice-versa.' },
-    { icon: 'team', title: 'Estiva', text: 'Equipas treinadas para carga e descarga com máxima segurança e rapidez.' },
-    { icon: 'handshake', title: 'Parceiros', text: 'Parceiros operacionais distribuídos por Angola.' },
-    { icon: 'globe', title: 'Cobertura nacional', text: 'Mobilização de meios em diferentes regiões do país.' },
-  ],
-  coverage:
-    'Acesso a meios adequados, documentação completa e uma operação acompanhada pela SAMBA OCEAN até à entrega final da mercadoria.',
+/* ---------- Cobertura nacional (a partir de "Porquê a Samba Ocean?") ---------- */
+export const coverage = {
+  title: 'Cobertura nacional',
+  label: 'Em todo o território nacional',
+  text: 'Rede de motoristas, estiva e parceiros distribuídos por Angola.',
+  follow: 'Operação seguida de perto até à entrega final da mercadoria.',
 };
 
 /* ---------- Qualidade e execução ---------- */
 export const quality = {
-  eyebrow: '07 — Qualidade, Segurança e Execução',
+  eyebrow: '06 — Qualidade, Segurança e Execução',
   title: 'Qualidade e Execução',
   statement:
     'O nosso compromisso é com a qualidade do serviço, segurança na execução e cumprimento total dos acordos.',
@@ -395,67 +381,65 @@ export const quality = {
 
 /* ---------- Porquê a Samba Ocean ---------- */
 export const why = {
-  eyebrow: '08 — Porquê a Samba Ocean?',
+  eyebrow: '07 — Porquê a Samba Ocean?',
   title: 'Porquê a Samba Ocean?',
-  intro: 'Seis razões para confiar a sua operação logística à SAMBA OCEAN.',
+  intro: 'Seis razões para confiar a sua operação à SAMBA OCEAN.',
   items: [
     {
       icon: 'target',
       title: 'Ponto único de contacto',
       text: 'Serviços integrados para simplificar a sua coordenação logística.',
       detail:
-        'Transporte, estiva e equipamentos coordenados por uma só equipa: do diagnóstico da necessidade à confirmação de entrega, fala sempre com a SAMBA OCEAN.',
+        'Transporte de mercadoria, estiva e aluguer de máquinas pesadas e defensas coordenados por uma só equipa, do diagnóstico da necessidade à conclusão da operação.',
     },
     {
       icon: 'fileClock',
       title: 'Proposta formal em 24h',
       text: 'Resposta comercial rápida e personalizada a cada necessidade.',
       detail:
-        'Depois do diagnóstico da sua necessidade, recebe uma proposta comercial formal em 24h, ajustada à sua operação.',
+        'Depois do diagnóstico da sua necessidade, recebe uma proposta comercial formal em 24h.',
     },
     {
       icon: 'globe',
       title: 'Cobertura nacional',
       text: 'Rede de motoristas, estiva e parceiros distribuídos por Angola.',
-      detail:
-        'De Luanda para todas as províncias e vice-versa, com capacidade para mobilizar meios em diferentes regiões do país.',
+      detail: 'Transportamos mercadorias em todo o território nacional, com foco em segurança e acompanhamento rigoroso.',
     },
     {
       icon: 'team',
       title: 'Equipas treinadas',
       text: 'Carga e descarga com máxima segurança e rapidez.',
       detail:
-        'Equipas preparadas para a carga e descarga de camiões e contentores e para o manuseamento de mercadoria pesada e delicada.',
+        'Equipas preparadas para a carga e descarga de mercadoria e para o manuseamento de mercadoria pesada e delicada.',
     },
     {
       icon: 'shield',
       title: 'Operações seguradas',
-      text: 'Cobertura de seguros e responsabilidade nos termos da lei.',
+      text: 'Cobertura de seguros e responsabilidade pelos danos que nos sejam imputáveis.',
       detail:
-        'As nossas operações contam com cobertura de seguros aplicável, nos termos da legislação em vigor e das condições das respectivas apólices.',
+        'As nossas operações contam com cobertura de seguros. Assumimos a responsabilidade pelos danos e prejuízos causados que nos sejam imputáveis.',
     },
     {
       icon: 'flag',
       title: 'Acompanhamento até à entrega',
       text: 'Operação seguida de perto até à entrega final da mercadoria.',
-      detail:
-        'Execução da operação com acompanhamento, documentação completa e conclusão com confirmação de entrega.',
+      detail: 'Execução da operação com acompanhamento, até à conclusão da operação.',
     },
   ],
 };
 
 /* ---------- Chamada para acção ---------- */
 export const cta = {
-  eyebrow: '09 — Contactos',
+  eyebrow: 'Obrigado · Contactos',
   title: 'Proposta formal em 24h',
   text: 'Conte-nos o que precisa de mover. Fazemos o diagnóstico da sua necessidade e enviamos uma proposta comercial formal em 24h.',
 };
 
 /* ---------- Formulário: serviços e províncias ---------- */
 export const formServices = [
-  'Transporte Interprovincial',
-  'Equipas de Estiva',
-  'Aluguer de Máquinas (com operador)',
+  'Transporte de Mercadoria',
+  'Estiva',
+  'Aluguer de Máquinas Pesadas e Defensas',
   'Solução integrada (vários serviços)',
   'Outro',
 ];

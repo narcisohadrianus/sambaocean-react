@@ -37,7 +37,7 @@ function FooterIcon({ name, size }) {
 /**
  * Rodapé em 4 colunas (ao estilo do site HONESUS): marca + descrição + botões
  * redondos de contacto, Empresa, Serviços e Contactos; por baixo, uma barra com
- * os direitos reservados e os dados oficiais (NIF e matrícula).
+ * os direitos reservados (e dados legais, se existirem em footer.legal).
  */
 export default function Footer() {
   return (
@@ -113,6 +113,7 @@ export default function Footer() {
         <div className="footer-bar">
           <div className="container footer-container footer-bar-inner">
             <p>{footer.copyright}</p>
+            {footer.legal.length > 0 && (
             <ul className="footer-legal">
               {footer.legal.map((d) => (
                 <li key={d.label}>
@@ -120,6 +121,7 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
+            )}
           </div>
         </div>
       </footer>

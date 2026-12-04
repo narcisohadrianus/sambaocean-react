@@ -118,7 +118,7 @@ export default function AngolaMap() {
           </text>
         </g>
       </svg>
-      <figcaption>Representação esquemática: de Luanda para todas as províncias e vice-versa.</figcaption>
+      <figcaption>Representação esquemática: cobertura em todo o território nacional.</figcaption>
     </figure>
   );
 }

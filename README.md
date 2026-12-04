@@ -1,7 +1,7 @@
 # Site institucional — SAMBA OCEAN
 
 Site da **SAMBA OCEAN – PRESTAÇÃO DE SERVIÇOS, Lda.** (Talatona, Luanda, Angola):
-logística, transporte interprovincial, equipas de estiva e aluguer de máquinas com operador.
+transporte de mercadoria, estiva e aluguer de máquinas pesadas e defensas.
 
 Feito em **React + Vite**, sem servidor (site estático). Os textos vêm da Apresentação Comercial 2026
 (`conteudo/apresentacao.md`).

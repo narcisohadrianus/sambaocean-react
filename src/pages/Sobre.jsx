@@ -1,5 +1,5 @@
 import usePageMeta from '../hooks/usePageMeta';
-import { meta, company, about, mission, values, quality, officialData, images } from '../data/site';
+import { meta, company, about, mission, values, quality, images } from '../data/site';
 import PageBanner from '../components/PageBanner';
 import Reveal from '../components/Reveal';
 import Icon from '../components/Icon';
@@ -41,7 +41,7 @@ export default function Sobre() {
       {/* Missão e visão */}
       <section className="grey-band band-pad" aria-labelledby="missao-title">
         <div className="container">
-          <MainTitle id="missao-title" title={mission.title} />
+          <MainTitle id="missao-title" title={mission.title} intro={mission.subtitle} />
           <div className="two-cols">
             <Reveal as="article" className="text-card is-accent">
               <h3>
@@ -56,6 +56,9 @@ export default function Sobre() {
               <p>{mission.vision}</p>
             </Reveal>
           </div>
+          <Reveal>
+            <p className="lead">{mission.summary}</p>
+          </Reveal>
         </div>
       </section>
 
@@ -78,27 +81,6 @@ export default function Sobre() {
             <QualityStatement />
             <QualityCards />
           </div>
-        </div>
-      </section>
-
-      {/* Dados oficiais */}
-      <section className="section" aria-labelledby="dados-title">
-        <div className="container">
-          <MainTitle
-            id="dados-title"
-            title="Dados oficiais"
-            intro={`${company.legalName} — sociedade comercial de direito angolano, sediada em Talatona, Luanda.`}
-          />
-          <Reveal>
-            <dl className="data-table">
-              {officialData.map((d) => (
-                <div key={d.label}>
-                  <dt>{d.label}</dt>
-                  <dd>{d.value}</dd>
-                </div>
-              ))}
-            </dl>
-          </Reveal>
         </div>
       </section>
 
