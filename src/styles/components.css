@@ -486,7 +486,7 @@
 .page-banner-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(45, 102, 174, 0.55) 0%, rgba(6, 18, 54, 0.82) 100%);
+  background: linear-gradient(180deg, rgba(45, 102, 174, 0.25) 0%, rgba(6, 18, 54, 0.45) 55%, rgba(6, 18, 54, 0.8) 100%);
 }
 
 .page-banner-inner {

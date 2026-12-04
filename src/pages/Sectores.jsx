@@ -12,7 +12,7 @@ export default function Sectores() {
 
   return (
     <>
-      <PageBanner title="Sectores" image={images.bannerIndustria} position="center 50%" crumbs={[{ label: 'Sectores' }]} />
+      <PageBanner title="Sectores" image={images.bannerIndustria} position="center 72%" crumbs={[{ label: 'Sectores' }]} />
 
       <section className="section" aria-labelledby="sectores-title">
         <div className="container">
