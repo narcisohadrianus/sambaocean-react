@@ -2,7 +2,6 @@ import usePageMeta from '../hooks/usePageMeta';
 import { meta, why, quality, images } from '../data/site';
 import PageBanner from '../components/PageBanner';
 import Reveal from '../components/Reveal';
-import CtaBand from '../components/CtaBand';
 import { Img, MainTitle, WhyGrid, QualityCards, QualityStatement, InsuranceNote } from '../components/Sections';
 
 export default function PorqueNos() {
@@ -37,8 +36,6 @@ export default function PorqueNos() {
           <InsuranceNote />
         </div>
       </section>
-
-      <CtaBand />
     </>
   );
 }
