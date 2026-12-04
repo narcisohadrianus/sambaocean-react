@@ -174,7 +174,7 @@ export const images = {
   bannerIndustria: { src: '/img/banner-industria.webp', w: 1920, h: 1078, alt: 'Instalação industrial com colunas e tubagens e equipas de colete refletor no local' },
   bannerCamioes: { src: '/img/banner-camioes-contentor.webp', w: 1920, h: 997, alt: 'Coluna de camiões com contentores e camião basculante em estrada de terra' },
   cardTerminal: { src: '/img/card-terminal-contentores.webp', w: 960, h: 521, alt: 'Terminal portuário com grua e contentores empilhados' },
-  cardTerminalCamioes: { src: '/img/card-terminal-camioes.webp', w: 960, h: 521, alt: 'Camiões sobre plataformas no terminal de contentores, prontos para distribuição' },
+  cardTerminalCamioes: { src: '/img/card-armazem-distribuicao.webp', w: 780, h: 470, alt: 'Armazém de distribuição com estantes e paletes de mercadoria organizadas' },
   cardCamioesRota: { src: '/img/card-camioes-rota.webp', w: 960, h: 498, alt: 'Coluna de camiões com contentores em estrada' },
   bannerMaquinas: { src: '/img/banner-maquinas-operadora.webp', w: 1920, h: 840, alt: 'Profissional de capacete amarelo ao telefone junto a um empilhador em armazém' },
 };
