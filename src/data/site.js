@@ -175,7 +175,7 @@ export const images = {
   bannerCamioes: { src: '/img/banner-camioes-contentor.webp', w: 1870, h: 1078, alt: 'Camiões com contentores em fila, com um profissional de colete a fazer o controlo da carga' },
   cardTerminal: { src: '/img/card-terminal-contentores.webp', w: 960, h: 521, alt: 'Terminal portuário com grua e contentores empilhados' },
   cardTerminalCamioes: { src: '/img/card-armazem-distribuicao.webp', w: 780, h: 470, alt: 'Armazém de distribuição com estantes e paletes de mercadoria organizadas' },
-  cardCamioesRota: { src: '/img/card-camioes-rota.webp', w: 960, h: 498, alt: 'Coluna de camiões com contentores em estrada' },
+  cardCamioesRota: { src: '/img/card-camioes-rota.webp', w: 960, h: 388, alt: 'Camiões com contentores em fila, com um profissional de colete a controlar a carga' },
   bannerMaquinas: { src: '/img/banner-maquinas-operadora.webp', w: 1920, h: 840, alt: 'Profissional de capacete amarelo ao telefone junto a um empilhador em armazém' },
 };
 
