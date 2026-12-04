@@ -95,7 +95,10 @@ export const footer = {
   addressLines: ['Condomínio Boulevard Benfica, Torre B1, Casa nº 502', 'Talatona — Luanda, Angola'],
   copyright: '© 2026 SAMBA OCEAN – Prestação de Serviços, Lda. Todos os direitos reservados',
   /* Dados legais na barra do rodapé (a apresentação actual não os indica) */
-  legal: [],
+  legal: [
+    { label: 'NIF', value: '5003456773' },
+    { label: 'Matrícula', value: '40138-26/260818' },
+  ],
 };
 
 /* ---------- Metadados (título + descrição por página) ---------- */
@@ -448,4 +451,11 @@ export const provinces = [
   'Bengo', 'Benguela', 'Bié', 'Cabinda', 'Cuando', 'Cubango', 'Cuanza Norte', 'Cuanza Sul',
   'Cunene', 'Huambo', 'Huíla', 'Icolo e Bengo', 'Luanda', 'Lunda Norte', 'Lunda Sul', 'Malanje',
   'Moxico', 'Moxico Leste', 'Namibe', 'Uíge', 'Zaire',
+];
+
+/* ---------- Dados oficiais (página Quem somos) ---------- */
+export const officialData = [
+  { label: 'NIF', value: '5003456773' },
+  { label: 'Matrícula', value: '40138-26/260818' },
+  { label: 'Sede', value: 'Talatona, Luanda, Angola' },
 ];
