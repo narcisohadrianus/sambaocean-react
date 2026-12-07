@@ -4,7 +4,7 @@ import PageBanner from '../components/PageBanner';
 import Reveal from '../components/Reveal';
 import Icon from '../components/Icon';
 import CtaBand from '../components/CtaBand';
-import { Img, MainTitle, ValuesGrid, QualityCards, QualityStatement, Highlight } from '../components/Sections';
+import { Img, MainTitle, QualityCards, QualityStatement, Highlight } from '../components/Sections';
 
 export default function Sobre() {
   usePageMeta(meta.sobre);
@@ -38,11 +38,11 @@ export default function Sobre() {
         </div>
       </section>
 
-      {/* Missão e visão */}
+      {/* Missão, visão e valores — os três lado a lado */}
       <section className="grey-band band-pad" aria-labelledby="missao-title">
         <div className="container">
-          <MainTitle id="missao-title" title={mission.title} intro={mission.subtitle} />
-          <div className="two-cols">
+          <MainTitle id="missao-title" title="Missão, Visão e Valores" intro={mission.subtitle} />
+          <div className="three-cols">
             <Reveal as="article" className="text-card is-accent">
               <h3>
                 <Icon name="target" size={24} strokeWidth={1.4} /> Missão
@@ -55,18 +55,16 @@ export default function Sobre() {
               </h3>
               <p>{mission.vision}</p>
             </Reveal>
+            <Reveal as="article" className="text-card is-accent" delay={200}>
+              <h3>
+                <Icon name="star" size={24} strokeWidth={1.4} /> Valores
+              </h3>
+              <p>{values.intro}</p>
+            </Reveal>
           </div>
           <Reveal>
-            <p className="lead">{mission.summary}</p>
+            <p className="lead mvv-summary">{mission.summary}</p>
           </Reveal>
-        </div>
-      </section>
-
-      {/* Valores */}
-      <section className="section" aria-labelledby="valores-title">
-        <div className="container">
-          <MainTitle id="valores-title" title={values.title} intro={values.intro} />
-          <ValuesGrid />
         </div>
       </section>
 

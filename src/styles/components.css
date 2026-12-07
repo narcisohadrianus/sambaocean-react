@@ -1012,3 +1012,29 @@ button[disabled] {
     margin-bottom: 40px;
   }
 }
+
+/* Missão, Visão e Valores na mesma fila */
+.three-cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.mvv-summary {
+  margin: 32px 0 0;
+  padding: 20px 28px;
+  background: #fff;
+  border-left: 4px solid var(--brand);
+  color: var(--navy);
+  font-size: clamp(16px, 1.4vw, 19px);
+  font-weight: 600;
+  line-height: 1.55;
+  text-align: left;
+}
+
+@media (max-width: 980px) {
+  .three-cols {
+    grid-template-columns: 1fr;
+  }
+}

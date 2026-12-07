@@ -176,10 +176,11 @@ export const images = {
   cardTerminal: { src: '/img/card-terminal-contentores.webp', w: 960, h: 521, alt: 'Terminal portuário com grua e contentores empilhados' },
   cardTerminalCamioes: { src: '/img/card-armazem-distribuicao.webp', w: 780, h: 470, alt: 'Armazém de distribuição com estantes e paletes de mercadoria organizadas' },
   cardCamioesRota: { src: '/img/card-camioes-rota.webp', w: 960, h: 388, alt: 'Camiões com contentores em fila, com um profissional de colete a controlar a carga' },
+  bannerDefensas: { src: '/img/banner-defensas.webp', w: 1920, h: 1372, alt: 'Defensas portuárias de borracha presas ao cais, ao longo da linha de atracação' },
   bannerMaquinas: { src: '/img/banner-maquinas-operadora.webp', w: 1920, h: 840, alt: 'Profissional de capacete amarelo ao telefone junto a um empilhador em armazém' },
 };
 
-/* ---------- Carrossel da página inicial (4 destaques) ---------- */
+/* ---------- Carrossel da página inicial (5 destaques) ---------- */
 export const heroSlides = [
   {
     title: 'Excelência em carga e operações com segurança',
@@ -192,8 +193,8 @@ export const heroSlides = [
     title: 'Transporte de Mercadoria',
     text: 'Em todo o território nacional, com segurança e acompanhamento rigoroso.',
     cta: { label: 'Saiba mais', to: '/servicos#transporte' },
-    image: images.bannerCais,
-    position: '65% 45%',
+    image: images.bannerCamioes,
+    position: '45% 72%',
   },
   {
     title: 'Estiva',
@@ -201,6 +202,13 @@ export const heroSlides = [
     cta: { label: 'Saiba mais', to: '/servicos#estiva' },
     image: images.bannerPorao,
     position: '60% 50%',
+  },
+  {
+    title: 'Aluguer de Máquinas Pesadas e Defensas',
+    text: 'Defensas para absorção de impacto na atracação, em portos e terminais.',
+    cta: { label: 'Saiba mais', to: '/servicos#maquinas' },
+    image: images.bannerDefensas,
+    position: '50% 62%',
   },
   {
     title: 'Aluguer de Máquinas Pesadas e Defensas',
