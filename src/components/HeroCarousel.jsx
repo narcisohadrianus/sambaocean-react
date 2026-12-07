@@ -105,7 +105,7 @@ export default function HeroCarousel() {
           const active = i === index;
           return (
             <div
-              key={s.title}
+              key={`${i}-${s.title}`}
               className={`carousel-slide${active ? ' is-active' : ''}${i === prev && !active ? ' is-prev' : ''}`}
               role="group"
               aria-roledescription="destaque"
@@ -149,7 +149,7 @@ export default function HeroCarousel() {
       <div className="carousel-indicators">
         {heroSlides.map((s, i) => (
           <button
-            key={s.title}
+            key={`${i}-${s.title}`}
             type="button"
             className={i === index ? 'is-active' : undefined}
             aria-label={`Ver destaque ${i + 1}: ${s.title}`}
