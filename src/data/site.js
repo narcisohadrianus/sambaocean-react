@@ -180,7 +180,7 @@ export const images = {
   bannerMaquinas: { src: '/img/banner-maquinas-operadora.webp', w: 1920, h: 840, alt: 'Profissional de capacete amarelo ao telefone junto a um empilhador em armazém' },
 };
 
-/* ---------- Carrossel da página inicial (5 destaques) ---------- */
+/* ---------- Carrossel da página inicial (4 destaques) ---------- */
 export const heroSlides = [
   {
     title: 'Excelência em carga e operações com segurança',
@@ -195,13 +195,6 @@ export const heroSlides = [
     cta: { label: 'Saiba mais', to: '/servicos#transporte' },
     image: images.bannerCamioes,
     position: '45% 72%',
-  },
-  {
-    title: 'Estiva',
-    text: 'Equipas treinadas para carga e descarga de mercadoria com máxima segurança e rapidez.',
-    cta: { label: 'Saiba mais', to: '/servicos#estiva' },
-    image: images.bannerPorao,
-    position: '60% 50%',
   },
   {
     title: 'Aluguer de Máquinas Pesadas e Defensas',
