@@ -5,7 +5,7 @@ import Icon, { BtnArrow } from './Icon';
 
 /* Todas as sub-áreas dos serviços, cada uma marcada com o serviço a que pertence */
 const allCards = services.flatMap((s) =>
-  s.items.map((item) => ({
+  s.items.filter((item) => !item.hideInSlider).map((item) => ({
     ...item,
     service: s.id,
     serviceTitle: s.title,

@@ -287,7 +287,7 @@ export const services = [
     items: [
       { icon: 'container', title: 'Carga e descarga de mercadoria', image: images.estivaDescarga },
       { icon: 'package', title: 'Manuseamento de mercadoria pesada e delicada', image: images.estivaCarga },
-      { icon: 'warehouse', title: 'Organização logística de mercadoria', image: images.armazemCarga },
+      { icon: 'warehouse', title: 'Organização logística de mercadoria', image: { src: '/img/card-armazem-estantes.webp', w: 960, h: 640, alt: 'Corredor de armazém com estantes, paletes e caixas organizadas' } },
     ],
     highlight: { label: 'Equipas treinadas', text: 'Carga e descarga com máxima segurança e rapidez' },
     image: images.estivaPorto,
@@ -303,9 +303,9 @@ export const services = [
     short: 'Equipamento com operador especializado, sem investimento em activos fixos.',
     intro: 'Apoie a sua operação sem necessidade de investimento em activos fixos.',
     items: [
-      { icon: 'forklift', title: 'Movimentação de grandes volumes', image: images.sectorPortos },
-      { icon: 'loader', title: 'Preparação de terrenos', image: images.maquinasCarregadora },
-      { icon: 'shield', title: 'Absorção de impacto', image: images.estivaCais },
+      { icon: 'forklift', title: 'Movimentação de grandes volumes', image: { src: '/img/card-grua-contentor.webp', w: 678, h: 452, alt: 'Camião com grua a movimentar um contentor, acompanhado por um profissional de colete' } },
+      { icon: 'loader', title: 'Preparação de terrenos', image: { src: '/img/card-preparacao-terreno.webp', w: 428, h: 321, alt: 'Cilindro compactador a preparar um terreno de terra batida' } },
+      { icon: 'shield', title: 'Absorção de impacto', image: images.estivaCais, hideInSlider: true },
     ],
     highlight: { label: 'Equipamentos', text: 'Equipamento com operador especializado' },
     image: { src: '/img/maquinas-defensas.webp', w: 1400, h: 1195, alt: 'Máquinas pesadas num terreno em preparação e defensas portuárias presas ao cais' },
