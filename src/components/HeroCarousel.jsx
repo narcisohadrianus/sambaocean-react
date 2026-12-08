@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { heroSlides } from '../data/site';
 import Icon, { BtnArrow } from './Icon';
 
-const INTERVAL = 6000;
+const INTERVAL = 4500; // 4,5 s por slide
 
 const prefersReducedMotion = () =>
   typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
