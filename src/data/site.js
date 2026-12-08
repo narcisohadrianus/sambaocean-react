@@ -315,7 +315,7 @@ export const services = [
       { icon: 'shield', title: 'Absorção de impacto', image: images.estivaCais },
     ],
     highlight: { label: 'Equipamentos', text: 'Equipamento com operador especializado' },
-    image: images.maquinasOperadora,
+    image: { src: '/img/maquinas-defensas.webp', w: 1400, h: 1195, alt: 'Máquinas pesadas num terreno em preparação e defensas portuárias presas ao cais' },
     cardImage: images.maquinasCarregadora,
   },
 ];
