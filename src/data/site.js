@@ -354,7 +354,7 @@ export const sectors = {
       title: 'Logístico',
       text: 'Movimentação e distribuição de mercadorias.',
       related: ['Transporte de Mercadoria', 'Estiva'],
-      image: images.armazemCarga,
+      image: { src: '/img/sector-logistico.webp', w: 780, h: 470, alt: 'Armazém logístico com estantes e paletes de mercadoria organizadas' },
     },
     {
       number: '02',
@@ -362,7 +362,7 @@ export const sectors = {
       title: 'Portos e Terminais',
       text: 'Movimentação e descarga de contentores.',
       related: ['Estiva', 'Aluguer de Máquinas Pesadas e Defensas'],
-      image: images.estivaCais,
+      image: { src: '/img/sector-porto-luanda.webp', w: 1100, h: 733, alt: 'Vista aérea do porto de Luanda, com cais, armazéns, gruas e rebocadores' },
     },
     {
       number: '03',
@@ -370,7 +370,7 @@ export const sectors = {
       title: 'Indústria',
       text: 'Abastecimento e distribuição de mercadoria.',
       related: ['Transporte de Mercadoria', 'Estiva'],
-      image: images.sectorIndustria,
+      image: { src: '/img/sector-industria-refinaria.webp', w: 980, h: 550, alt: 'Instalação industrial com colunas e tubagens e equipas de colete refletor no local' },
     },
   ],
 };
