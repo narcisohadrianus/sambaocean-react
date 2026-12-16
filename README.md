@@ -63,5 +63,5 @@ O site pronto fica na pasta **`dist/`**. Para ver essa versão localmente: `npm 
 ## Formulário de proposta
 
 O formulário não usa servidor: depois de validar os campos, abre uma mensagem já preenchida no
-programa de e-mail (para `geral@sambaocean.com`) ou no WhatsApp (+244 924 188 376). Os dados
+programa de e-mail (para `geral@sambaocean.com`) ou no WhatsApp (+244 976 044 408). Os dados
 não ficam guardados no site.

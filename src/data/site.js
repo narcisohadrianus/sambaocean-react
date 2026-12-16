@@ -23,10 +23,10 @@ export const company = {
 };
 
 export const contacts = {
-  phone: '+244 924 188 376',
-  phoneHref: 'tel:+244924188376',
-  whatsapp: 'https://wa.me/244924188376',
-  whatsappNumber: '244924188376',
+  phone: '+244 976 044 408',
+  phoneHref: 'tel:+244976044408',
+  whatsapp: 'https://wa.me/244976044408',
+  whatsappNumber: '244976044408',
   email: 'geral@sambaocean.com',
   emailHref: 'mailto:geral@sambaocean.com',
   website: 'www.sambaocean.com',
@@ -66,8 +66,8 @@ export const footer = {
     'Soluções integradas, pautadas pela qualidade, eficiência e segurança, para mover a sua operação.',
   /* Botões redondos por baixo da descrição (a SAMBA OCEAN não tem redes sociais) */
   quickLinks: [
-    { icon: 'whatsapp', href: 'https://wa.me/244924188376', label: 'WhatsApp (abre numa nova janela)', external: true },
-    { icon: 'phone', href: 'tel:+244924188376', label: 'Ligar para +244 924 188 376' },
+    { icon: 'whatsapp', href: 'https://wa.me/244976044408', label: 'WhatsApp (abre numa nova janela)', external: true },
+    { icon: 'phone', href: 'tel:+244976044408', label: 'Ligar para +244 976 044 408' },
     { icon: 'mail', href: 'mailto:geral@sambaocean.com', label: 'Enviar e-mail para geral@sambaocean.com' },
   ],
   columns: [
@@ -131,7 +131,7 @@ export const meta = {
   contactos: {
     title: 'Contactos e Pedido de Proposta · SAMBA OCEAN',
     description:
-      'Fale com a SAMBA OCEAN: +244 924 188 376 · geral@sambaocean.com · Condomínio Boulevard Benfica, Torre B1, Casa nº 502, Talatona – Luanda.',
+      'Fale com a SAMBA OCEAN: +244 976 044 408 · geral@sambaocean.com · Condomínio Boulevard Benfica, Torre B1, Casa nº 502, Talatona – Luanda.',
   },
   notFound: {
     title: 'Página não encontrada · SAMBA OCEAN',
